@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+  <!-- sharedpref 与设备凭据都不能进云备份/换机迁移。 -->
+  <cloud-backup>
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="relay-credentials.bin" />
+    <exclude domain="file" path="relay-credentials.bin.tmp" />
+  </cloud-backup>
+  <device-transfer>
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="relay-credentials.bin" />
+    <exclude domain="file" path="relay-credentials.bin.tmp" />
+  </device-transfer>
+</data-extraction-rules>
